@@ -24,13 +24,6 @@ Fluent Preprocessor allows users to configure aerodynamic simulations and genera
 
 ## Installation
 
-Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd Fluent-Preprocessor
-```
-
 Install dependencies:
 
 ```bash
