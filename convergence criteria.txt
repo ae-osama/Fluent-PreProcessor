@@ -1,0 +1,6 @@
+convergence criteria
+saving cas file for base file that will be the first alpha case in the sweep
+change operating pressure to operating conditions
+interface two meshes 
+read 2d mesh option
+intake PR and distortion coefficient values 

@@ -1,0 +1,59 @@
+## SOLVER SETTINGS ##
+file/read-case (mesh file location)
+q
+define/models/steady (if steady is selected and if other is selected then that )
+yes (if transient is selected )
+define/models/viscous (model name)
+yes
+
+# pressure based or density based #
+define/models/solver
+pressure-based or density based-explicit or density-based-implicit
+q
+q
+
+##
+## ENERGY
+##
+define models energy 
+yes
+no
+no 
+no
+yes
+
+
+##
+## Materials change ##
+##
+
+
+define/materials/change-create/air
+air
+yes
+methods ( can be anyone)
+# if constant #
+value
+no
+no
+no
+no
+no
+no
+
+#if any other# ( IDEAL GAS)
+ 
+method (ideal-gas)
+no
+no
+yes
+Sutherland or power law (viscosity method)
+enter
+enter
+enter
+enter
+
+no
+no
+no
+
